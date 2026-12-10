@@ -7,8 +7,6 @@
 - 💬 Ask me about **Problem Solving, Math Logic & Reasoning**
 - 📫 Reach me on **LinkedIn**: [kishore-kumar](https://www.linkedin.com/in/kishore-kumar-j-cse)
 
----https://www.linkedin.com/in/kishore-kumar-j-cse/
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="https://www.linkedin.com/in/kishore-kumar-j-cse" target="_blank">
