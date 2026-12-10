@@ -5,16 +5,16 @@
 - 🌱 I’m currently learning **CP and distributed systems**
 - 👯 I’m looking to collaborate on **Full-Stack Development**
 - 💬 Ask me about **Problem Solving, Math Logic & Reasoning**
-- 📫 Reach me on **LinkedIn**: https://www.linkedin.com/in/kishore-kumar-547a79329/
+- 📫 Reach me on **LinkedIn**: [kishore-kumar](https://www.linkedin.com/in/kishore-kumar-j-cse)
 
----
+---https://www.linkedin.com/in/kishore-kumar-j-cse/
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://www.linkedin.com/in/ganesh-kumar7" target="_blank">
+  <a href="https://www.linkedin.com/in/kishore-kumar-j-cse" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
   </a>
-  <a href="https://www.leetcode.com/ganeshkumar2006" target="_blank">
+  <a href="https://www.leetcode.com/Kishore_231" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
   </a>
 
